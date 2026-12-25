@@ -1,0 +1,331 @@
+/* Crash report email body placeholder */
+"<Please provide as much details as possible about what you were doing when the crash occurred.>" = "<لطفاً تا حد امکان جزئیات بیشتری درباره کاری که هنگام بروز خطا انجام می‌دادید، ارائه دهید.>";
+
+/* Support email body placeholder */
+"<Please state your question or problem here>" = "<لطفاً سؤال یا مشکل خود را اینجا مطرح کنید>";
+
+/* An error message */
+"A server installation could not be found. Check the server address." = "سروری یافت نشد. نشانی سرور را بررسی کنید.";
+
+/* Acknowledgements */
+"Acknowledgements" = "تقدیر و تشکرها";
+
+/* Title of alert for adding a category */
+"Add Category" = "افزودن دسته‌بندی";
+
+/* Item to show all notes */
+"All" = "همه";
+
+/* A menu action
+   A menu option for cancelling */
+"Cancel" = "لغو";
+
+/* Header title, categories */
+"CATEGORIES" = "دسته‌بندی‌ها";
+
+/* 'Category' menu item */
+"Category" = "دسته‌بندی";
+
+/* Action to change category of a note */
+"Category…" = "دسته‌بندی…";
+
+/* Action to change category of a note */
+"Change Category…" = "تغییر دسته‌بندی…";
+
+/* An error message */
+"Check username and password." = "نام کاربری و رمز عبور را بررسی کنید.";
+
+/* Crash report email subject */
+"NextcloudNotes Crash Report" = "گزارش خرابی یادداشت‌های Nextcloud";
+
+/* No comment provided by engineer. */
+"NextcloudNotes crashed last time it was launched. Do you want to send a report to the developer?" = "برنامه یادداشت‌های Nextcloud در آخرین اجرا با خطا مواجه شد. آیا مایلید گزارشی برای توسعه‌دهنده ارسال کنید؟";
+
+/* Support email subject */
+"NextcloudNotes Support Request" = "درخواست پشتیبانی یادداشت‌های Nextcloud";
+
+/* A button title */
+"Connect" = "اتصال";
+
+/* Status information, connected */
+"Connected to Notes on the server" = "به یادداشت‌ها روی سرور متصل است";
+
+/* An error message title */
+"Connection failure" = "خطای اتصال";
+
+/* Alert view title */
+"Crash Detected" = "خرابی شناسایی شد";
+
+/* Action to delete a note */
+"Delete" = "حذف";
+
+/* A menu action */
+"Delete Note" = "حذف یادداشت";
+
+/* Prompt on alert for adding a category */
+"Enter a name for the new category" = "نامی برای دسته‌بندی جدید وارد کنید";
+
+/* The title of an error message */
+"Error Adding Note" = "خطا در افزودن یادداشت";
+
+/* The title of an error message */
+"Error Deleting Note" = "خطا در حذف یادداشت";
+
+/* The title of an error message */
+"Error Getting Note" = "خطا در دریافت یادداشت";
+
+/* The title of an error message */
+"Error Syncing Notes" = "خطا در همگام‌سازی یادداشت‌ها";
+
+/* The title of an error message */
+"Error Updating Note" = "خطا در به‌روزرسانی یادداشت";
+
+/* The title of an error message */
+"Error Updating Notes" = "خطا در به‌روزرسانی یادداشت‌ها";
+
+/* An error message */
+"Failed to connect to a server. Check your settings." = "اتصال به سرور ناموفق بود. تنظیمات خود را بررسی کنید.";
+
+/* Item to show favorite notes */
+"Favorites" = "برگزیده‌ها";
+
+/* A menu option for plain sharing in html format */
+"HTML" = "HTML";
+
+/* A status label indicating that the user is logged in */
+"Logged In" = "وارد شده";
+
+/* Header title, main */
+"MAIN" = "اصلی";
+
+/* A menu option for sharing in markdown format */
+"Markdown" = "Markdown";
+
+/* The title of a new note */
+"New note" = "یادداشت جدید";
+
+/* No comment provided by engineer. */
+"No thanks" = "نه، متشکرم";
+
+/* Status information, not connected */
+"Not connected to Notes on a server" = "به یادداشت‌ها روی سرور متصل نیست";
+
+/* A status label indicating that the user is not logged in */
+"Not Logged In" = "وارد نشده";
+
+/* Message about not being logged in */
+"Not logged in" = "وارد نشده";
+
+/* Title of the hint shown when pull-to-refresh cannot sync */
+"Not Synchronized" = "همگام‌سازی نشد";
+
+/* Title of alert to change title */
+"Note Title" = "عنوان یادداشت";
+
+/* An error message */
+"Notes could not be found on your server. Make sure it is installed and enabled" = "برنامه یادداشت‌ها روی سرور شما یافت نشد. مطمئن شوید که نصب و فعال شده است";
+
+/* An error message title */
+"Notes not found" = "یادداشت‌ها یافت نشد";
+
+/* Shown when pull-to-refresh is used in offline mode */
+"Offline Mode is on. Turn it off in Settings to sync." = "حالت آفلاین روشن است. برای همگام‌سازی، آن را در تنظیمات خاموش کنید.";
+
+/* Button, OK */
+"OK" = "تایید";
+
+/* Title for Open In activity */
+"Open in…" = "باز کردن در…";
+
+/* A menu option for sharing in plain text format */
+"Plain Text" = "متن ساده";
+
+/* A message
+   A message to check network connection */
+"Please check network connection and login." = "لطفاً اتصال شبکه و ورود را بررسی کنید.";
+
+/* Notes modified in the previous thirty days */
+"Previous 30 Days" = "۳۰ روز گذشته";
+
+/* Notes modified in the previous seven days */
+"Previous 7 Days" = "۷ روز گذشته";
+
+/* A button title */
+"Reconnect" = "اتصال مجدد";
+
+/* Action to change title of a note
+   Caption of Rename button */
+"Rename" = "تغییر نام";
+
+/* Message of alert to change title */
+"Rename the note" = "تغییر نام یادداشت";
+
+/* Action to change title of a note */
+"Rename…" = "تغییر نام…";
+
+/* A menu option for sharing in rich text format */
+"Rich Text" = "متن غنی";
+
+/* Alert title for selecting server brand */
+"Server" = "سرور";
+
+/* An error message title */
+"Server not found" = "سرور یافت نشد";
+
+/* A message title */
+"Server Reachable" = "سرور در دسترس است";
+
+/* Title of a menu with sharing options */
+"Share Note As" = "اشتراک‌گذاری یادداشت به‌صورت";
+
+/* A message */
+"The network connection is working properly." = "اتصال شبکه به‌درستی کار می‌کند.";
+
+/* An error message */
+"The note does not exist" = "یادداشت وجود ندارد";
+
+/* Shown when pull-to-refresh is used without a connection to the server */
+"The server is not reachable." = "سرور در دسترس نیست.";
+
+/* An error message */
+"This note is read-only and cannot be deleted." = "این یادداشت فقط خواندنی است و قابل حذف نیست.";
+
+/* An error message */
+"This note is read-only. Your changes were not saved." = "این یادداشت فقط خواندنی است. تغییرات شما ذخیره نشد.";
+
+/* Notes modified today */
+"Today" = "امروز";
+
+/* Alert message for selecting server brand */
+"Unable to automatically detect type of server.\nPlease select:" = "تشخیص خودکار نوع سرور ممکن نیست.\nلطفاً انتخاب کنید:";
+
+/* A message title
+   The title of an error message */
+"Unable to Reach Server" = "دسترسی به سرور ممکن نیست";
+
+/* An error message title */
+"Unauthorized" = "غیرمجاز";
+
+/* Text displayed for notes not assigned to a category */
+"Uncategorized" = "بدون دسته‌بندی";
+
+/* Message with Notes version, product name and version */
+"Using Notes %1$@ on %2$@ %3$@." = "استفاده از یادداشت‌ها %1$@ روی %2$@ %3$@.";
+
+/* No comment provided by engineer. */
+"Yes, please!" = "بله، لطفاً!";
+
+/* HUD subtitle when checking server capabilities */
+"Checking server capabilities" = "در حال بررسی قابلیت‌های سرور";
+
+/* HUD subtitle when checking server settings */
+"Checking server settings" = "در حال بررسی تنظیمات سرور";
+
+/* HUD subtitle when checking server status */
+"Checking server status" = "در حال بررسی وضعیت سرور";
+
+/* No comment provided by engineer. */
+"Connection error" = "Connection error";
+
+/* No comment provided by engineer. */
+"Do you want to connect to the server anyway?" = "Do you want to connect to the server anyway?";
+
+/* An error message title */
+"Error" = "خطا";
+
+/* No comment provided by engineer. */
+"No" = "خیر";
+
+/* Title of alert to change notes folder */
+"Notes Folder" = "پوشه‌ی یادداشت ها";
+
+/* A menu option for sharing in pdf format */
+"PDF" = "PDF";
+
+/* Caption of Save button */
+"Save" = "ذخیره";
+
+/* No comment provided by engineer. */
+"The certificate for this server is invalid" = "حجم فایل معتبر نیست";
+
+/* No comment provided by engineer. */
+"View Certificate" = "مشاهده گواهی";
+
+/* No comment provided by engineer. */
+"Yes" = "بله";
+
+// NEXTCLOUD
+"Select the account to add"   = "حساب کاربری مورد نظر را برای افزودن انتخاب کنید";
+
+"Notes" = "یادداشت‌ها";
+
+"Cancel" = "لغو";
+"Scan QR Code" = "اسکن کد QR";
+"Close" = "بستن";
+"Server Address" = "نشانی سرور";
+"The address of your Nextcloud web interface when you open it in your browser." = "نشانی رابط وب Nextcloud شما هنگامی که آن را در مرورگر باز می‌کنید.";
+"The entered server address is invalid." = "نشانی سرور وارد شده معتبر نیست.";
+"Accounts from our other apps were found on this device. Would you like to add one of these?" = "حساب‌های کاربری از برنامه‌های دیگر ما در این دستگاه یافت شد. آیا مایلید یکی از آن‌ها را اضافه کنید؟";
+"Shared Accounts" = "حساب‌های مشترک";
+
+// SettingsView
+"Account" = "حساب کاربری";
+"Log Out" = "خروج از حساب";
+"Synchronization" = "همگام‌سازی";
+"Synchronize on Start" = "همگام‌سازی در شروع برنامه";
+"Offline Mode" = "حالت آفلاین";
+"Server Settings" = "تنظیمات سرور";
+"Notes Path" = "مسیر یادداشت‌ها";
+"Internal Editor" = "ویرایشگر داخلی";
+"File Extension" = "پسوند فایل";
+"About This App" = "درباره این برنامه";
+"Client Version" = "نسخه کلاینت";
+"Server Version" = "نسخه سرور";
+"Privacy and Legal Policy" = "سیاست حریم خصوصی و قوانین";
+"Show Source Code on GitHub" = "نمایش کد منبع در گیت‌هاب";
+"Logout" = "خروج از حساب کاربری";
+"Are you sure you want to log out?" = "آیا مطمئن هستید که می‌خواهید خارج شوید؟";
+"Enter a name for the folder where notes should be saved on the server" = "نام پوشه‌ای را که یادداشت‌ها باید در سرور ذخیره شوند وارد کنید";
+"Settings" = "تنظیمات";
+
+/* Onboarding title. The placeholder is the app name. */
+"Welcome to %@" = "به %@ خوش آمدید";
+
+/* Onboarding feature title. */
+"Your Data, Your Control" = "داده‌های شما، کنترل شما";
+
+/* Onboarding feature description. */
+"Keep your data secure and under your control." = "داده‌های خود را امن و تحت کنترل خود نگه دارید.";
+
+/* Onboarding feature title. */
+"Secure Collaboration" = "همکاری امن";
+
+/* Onboarding feature description. */
+"Work together and exchange files securely." = "با هم کار کنید و فایل‌ها را به‌صورت امن تبادل کنید.";
+
+/* Onboarding feature title. */
+"Always in Sync" = "همیشه همگام";
+
+/* Onboarding feature description. */
+"Your notes stay up to date across all your devices." = "یادداشت‌های شما در همه دستگاه‌هایتان به‌روز می‌مانند.";
+
+/* Onboarding feature title. */
+"Works Offline" = "کار به‌صورت آفلاین";
+
+/* Onboarding feature description. */
+"Keep writing even without a connection." = "حتی بدون اتصال هم به نوشتن ادامه دهید.";
+
+/* Accessibility label of the button with more note actions */
+"More" = "بیشتر";
+
+/* Action to preview a note */
+"Preview" = "پیش‌نمایش";
+
+/* Action to share a note */
+"Share" = "اشتراک‌گذاری";
+
+/* Direct editing failure followed by the underlying error */
+"Cannot open file for direct editing: %@" = "امکان باز کردن فایل برای ویرایش مستقیم وجود ندارد: %@";
+
+/* Action offered when the collaborative editor fails to load */
+"Switch to Internal Editor" = "رفتن به «ویرایشگر داخلی»";

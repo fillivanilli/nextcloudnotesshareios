@@ -1,0 +1,20 @@
+/* 
+  Root.strings
+  iOCNotes
+
+  Created by Peter Hedlund on 6/22/14.
+  Copyright (c) 2014 Peter Hedlund. All rights reserved.
+*/
+"About" = "Over";
+
+"Acknowledgements" = "Colofon";
+
+"Advanced Settings" = "Geavanceerde instellingen";
+
+"Caution: Turning the switch on will remove all notes locally. Unsynced changes will be lost. Use only if you are experiencing problems." = "Let op: hiermee worden alle notities lokaal verwijderd. Niet-gesynchroniseerde wijzigingen gaan verloren. Gebruik dit alleen om problemen te verhelpen.";
+
+"Reset local notes database" = "Lokale notitiedatabase wissen";
+
+"Third-party licenses" = "Licenties van derden";
+
+"Version" = "Versie";
